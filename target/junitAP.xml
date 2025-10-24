@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="59.642" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Asian Paints Shopping Cart" name="Navigate to shopping cart" time="59.197">
+<system-out><![CDATA[
+* Background Feature........................................................passed
+Given User needs to be on the home page of asian paints.....................passed
+When User clicks on the cart button on the right corner of the home page....passed
+And User clicked on Start Shopping hyperLink................................passed
+And User will navigate to the Shopping page.................................passed
+And User will click on the Shop now button..................................passed
+Then User navigated to the product catalogue page...........................passed
+]]></system-out>
+</testcase>
+</testsuite>

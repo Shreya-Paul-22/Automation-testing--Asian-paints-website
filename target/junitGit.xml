@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="52.23" tests="2" skipped="0" failures="0" errors="0">
+<testcase classname="Asian Paints Shopping Cart" name="Product availability on given pin code - Example #1.1" time="27.004">
+<system-out><![CDATA[
+* Background Feature........................................................passed
+Given User needs to be on the product details page..........................passed
+When User needs to enter 0 and 1............................................passed
+And User clicked on the CHECK button........................................passed
+Then User will able to see the availability of the product..................passed
+]]></system-out>
+</testcase>
+<testcase classname="Asian Paints Shopping Cart" name="Product availability on given pin code - Example #1.2" time="25.015">
+<system-out><![CDATA[
+* Background Feature........................................................passed
+Given User needs to be on the product details page..........................passed
+When User needs to enter 0 and 2............................................passed
+And User clicked on the CHECK button........................................passed
+Then User will able to see the availability of the product..................passed
+]]></system-out>
+</testcase>
+</testsuite>

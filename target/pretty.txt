@@ -1,0 +1,13 @@
+
+@tag @tag1
+Scenario: Navigate to shopping cart                                        # src/test/resources/features/shoppingcart.feature:28
+  * Background Feature                                                     # com.stepdef.ShoppingCartStepDef.background_feature()
+  Given User needs to be on the home page of asian paints                  # com.stepdef.ShoppingCartStepDef.user_needs_to_be_on_the_home_page_of_asian_paints()
+  When User clicks on the cart button on the right corner of the home page # com.stepdef.ShoppingCartStepDef.user_clicks_on_the_cart_button_on_the_right_corner_of_the_home_page()
+  And User clicked on Start Shopping hyperLink                             # com.stepdef.ShoppingCartStepDef.user_clicked_on_start_shopping_hyper_link()
+  And User will navigate to the Shopping page                              # com.stepdef.ShoppingCartStepDef.user_will_navigate_to_the_shopping_page()
+  And User will click on the Shop now button                               # com.stepdef.ShoppingCartStepDef.user_will_click_on_the_shop_now_button()
+  Then User navigated to the product catalogue page                        # com.stepdef.ShoppingCartStepDef.user_navigated_to_the_product_catalogue_page()
+
+    Embedding image [image/png 615223 bytes]
+

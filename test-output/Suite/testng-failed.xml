@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="WebDriver" value="Edge"/>
+  <test thread-count="5" parallel="tests" name="Test2(failed)">
+    <classes>
+      <class name="com.tests.HomePageTest">
+        <methods>
+          <include name="initT"/>
+          <include name="tearDown"/>
+          <include name="goToProductDetailsPage"/>
+        </methods>
+      </class> <!-- com.tests.HomePageTest -->
+    </classes>
+  </test> <!-- Test2(failed) -->
+  <test thread-count="5" parallel="tests" name="Test3(failed)">
+    <classes>
+      <class name="com.tests.HomePageTest">
+        <methods>
+          <include name="initT"/>
+          <include name="tearDown"/>
+          <include name="negativeScenario" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.tests.HomePageTest -->
+    </classes>
+  </test> <!-- Test3(failed) -->
+  <test thread-count="5" parallel="tests" name="Test4(failed)">
+    <classes>
+      <class name="com.tests.HomePageTest">
+        <methods>
+          <include name="initT"/>
+          <include name="tearDown"/>
+          <include name="pinCodeCheck" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.tests.HomePageTest -->
+    </classes>
+  </test> <!-- Test4(failed) -->
+</suite> <!-- Failed suite [Suite] -->
